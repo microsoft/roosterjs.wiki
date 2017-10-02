@@ -1,3 +1,4 @@
-[How to use](How-to-use)
+Go back to [Quick Start](Quick-Start)
 
-Go back to [Home](home)
+This page is under construction. Please come back later, thanks!
+

@@ -1,6 +1,6 @@
 Go back to [How to use](How-to-use)
 
-This page is under construction. Please come back later, thanks!
+Please open sub topics below:
 
 ### Sub topics:
 
@@ -8,7 +8,7 @@ This page is under construction. Please come back later, thanks!
 
 [Create an editor using createEditor() API](Create-an-editor-using-createEditor()-API)
 
-[Set initial HTML content](Set-initial-HTML-content)
+[Create an editor using Editor class](Create-an-editor-using-Editor-class)
 
 [Add format buttons](Add-format-buttons)
 

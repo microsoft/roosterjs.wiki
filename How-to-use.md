@@ -1,12 +1,6 @@
 Go back to [Home](Home)
 
-Welcome to RoosterJs!
-
-### Sub topics:
-
-Go back to [How to use](How-to-use)
-
-Please open sub topics below:
+This section will introduce the basic knowledge of roosterjs. Please open sub topics below:
 
 ### Sub topics:
 

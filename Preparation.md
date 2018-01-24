@@ -32,7 +32,7 @@ Before start, let's see the different ways to use roosterjs. There are several w
 
 ### Reference to rooster.js directly
 
-    It is a simple way to reference to rooster.js from HTML file directly, then you can reference to all roosterjs types/functions/classes via `roosterjs` object:
+It is a simple way to reference to rooster.js from HTML file directly, then you can reference to all roosterjs types/functions/classes via `roosterjs` object:
 
 ```html
 <html>
@@ -49,7 +49,7 @@ Before start, let's see the different ways to use roosterjs. There are several w
 
 ### Reference to rooster-amd.js using `require`
 
-    When working with NodeJs, you can use `require` to reference to rooster-amd.js:
+When working with NodeJs, you can use `require` to reference to rooster-amd.js:
 
 ```javascript
 var roosterjs = require("./rooster-amd.js");
@@ -59,7 +59,7 @@ var editor = roosterjs.createEditor(contentDiv);
 
 ### Reference to rooster-amd.js in typescript
 
-    With typescript, you can use import keyword to reference rooster-amd.js:
+With typescript, you can use import keyword to reference rooster-amd.js:
 
 ```typescript
 import * as RoosterJs from './rooster-amd';

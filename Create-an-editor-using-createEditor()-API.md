@@ -5,7 +5,11 @@ The easiest way to create a new editor is to use createEditor() API.
 ## createEditor function
 
 ```typescript
-function createEditor(contentDiv: HTMLDivElement, additionalPlugins?: EditorPlugin[], initialContent?: string): Editor;
+function createEditor(
+    contentDiv: HTMLDivElement,
+    additionalPlugins?: EditorPlugin[],
+    initialContent?: string
+): Editor;
 ```
 
 This function will create a new roosterjs editor using the passed-in DIV element with most common options.

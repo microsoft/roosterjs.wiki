@@ -4,7 +4,7 @@ Before start, let's see the different ways to use roosterjs. There are several w
 
 ## Use packed file
 
-    Under package roosterjs/dist, there are 8 files:
+    Under package roosterjs/dist, there are 10 files:
 
 1. `rooster.js`
     The packed code for roosterjs, contains all packages
@@ -18,17 +18,24 @@ Before start, let's see the different ways to use roosterjs. There are several w
 4. `rooster-min.js`
     Minified version of rooster.js
 
-5. `rooster-amd.js`
+5. `rooster-min.js.map`
+    Source map for minified version of rooster.js
+
+6. `rooster-amd.js`
     The packed code for roosterjs, in AMD format
 
-6. `rooster-amd.d.ts`
+7. `rooster-amd.d.ts`
     Type definition for rooster-amd.js
 
-7. `rooster-amd.js.map`
+8. `rooster-amd.js.map`
     Source map for rooster-amd.js
 
-8. `rooster-amd-min.js`
+9. `rooster-amd-min.js`
     Minified version of rooster-amd.js
+
+10. `roosterjs-amd-min.js.map`
+    Source map for minified version of rooster-amd.js
+
 
 ### Reference to rooster.js directly
 

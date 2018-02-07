@@ -1,4 +1,4 @@
-Go back to [Quick Start](Quick-Start)
+Go back to [How to use](How-to-use)
 
 It is very popular to show current format state on format bar when user is editing. For example, if current selected text is in bold state, the "bold" button will show a checked state. RoosterJs provides `getFormatState()` API in roosterjs-editor-api package to get current state.
 

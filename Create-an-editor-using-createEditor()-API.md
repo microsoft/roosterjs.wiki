@@ -1,4 +1,4 @@
-Go back to [Quick Start](Quick-Start)
+Go back to [How to use](How-to-use)
 
 The easiest way to create a new editor is to use createEditor() API.
 

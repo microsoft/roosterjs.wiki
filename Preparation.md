@@ -1,4 +1,4 @@
-Go back to [Quick Start](Quick-Start)
+Go back to [How to use](How-to-use)
 
 Before start, let's see the different ways to use roosterjs. There are several ways to use RoosterJs, all of these ways have the same functionalities. You just need to pick one according to your project environment.
 

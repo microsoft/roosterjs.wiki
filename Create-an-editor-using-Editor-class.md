@@ -1,4 +1,4 @@
-Go back to [Quick Start](Quick-Start)
+Go back to [How to use](How-to-use)
 
 [createEditor](Create-an-editor-using-createEditor()-API) function provides the most common options to quickly create an editor. However, if you want to have more controls on a highly customized editor, you should directly use Editor class.
 

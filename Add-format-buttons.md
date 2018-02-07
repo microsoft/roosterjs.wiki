@@ -1,4 +1,4 @@
-Go back to [Quick Start](Quick-Start)
+Go back to [How to use](How-to-use)
 
 RoosterJs is a framework-independnt javascript HTML editor, so it doesn't have any UI component such as format buttons. But it does provide the ability to do format operations. So what you need to do is to build your format bar UI base on any existing UI framework you are using in your project, and call format APIs from roosterJs in the event handlers of your UI components.
 

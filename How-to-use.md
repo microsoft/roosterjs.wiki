@@ -12,7 +12,7 @@ This section will introduce the basic knowledge of roosterjs. Please open sub to
 
 [Add format buttons](Add-format-buttons)
 
-[Show foramt state](Show-format-state)
+[Show format state](Show-format-state)
 
 [Set and retrieve content](Set-and-retrieve-content)
 

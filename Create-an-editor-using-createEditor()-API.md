@@ -17,26 +17,11 @@ This function will create a new roosterjs editor using the passed-in DIV element
 By default it will load 4 basic plugins:
 
 1. ContentEdit
-
-    This plugin will handle common edit operation which is not provided by web-browser. 
-    For example, when press Tab key in a list, with this plugin editor will indent current list item, while the
-    default browser behavior is to focus to next element outside editor.
-
 2. DefaultShortcut
-
-    This plugin provides handlers to most common used shortcuts, such as Ctrl-B, Ctrl-I, Ctrl-U, Ctrl-., Ctrl-/, ...
-
 3. HyperLink
-
-    This plugin provides two functionalities:
-    
-    For all hyperlinks inside the editor content, handle Ctrl + Click event to open this link since hyperlink can't be directly opened in editing mode
-
-    When provided a string callback, this plugin will show a tooltip on hyperlink when hovering to tell user information about this link
-
 4. PasteManager
 
-    This plugin handles paste event, retrieve pasted content and insert it into content. It supports pasting both HTML content and inline image.
+For more information about these plugins, please see [Built-in plugins](Built-in-plugins).
 
 ## Parameters
 
@@ -73,3 +58,11 @@ let editor = createEditor(
 ```
 
 If you need to change more options, change parameter of default plugins, or remove any default plugin, please see [Create an editor using Editor class](Create-an-editor-using-Editor-class).
+
+### More info
+
+**Package:** roosterjs
+
+**Support from:** 6.0.0
+
+**Source code:** [createEditor.ts](https://github.com/Microsoft/roosterjs/blob/master/packages/roosterjs/lib/createEditor.ts)

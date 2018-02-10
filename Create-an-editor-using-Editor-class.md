@@ -31,7 +31,7 @@ All the elements, including the option itself, are optional. So you only need to
 
 Use plugins parameter to specify a plugin array that you want to use within your editor. If not specified, the default value will be an empty array, which means there is no plugin is used (except Undo, see below).
 
-It is highly recommended to included the [4 basic plugins](Create-an-editor-using-createEditor()-API) with your editor since they will provide the basic editing functions such as bullet list operations, pasting operations, default shortcut and automatically hyperlink. And using the plugin parameter allow you to pass in parameters to each plugin to customize them.
+It is highly recommended to included the [4 basic plugins](Built-in-plugins) with your editor since they will provide the basic editing functions such as bullet list operations, pasting operations, default shortcut and automatically hyperlink. And using the plugin parameter allow you to pass in parameters to each plugin to customize them.
 
 Besides the basic plugins, you can also add your own plugins or 3rd party plugins.
 
@@ -153,3 +153,11 @@ window.onload = () => {
 }
 
 ```
+
+### More info
+
+**Package:** roosterjs-editor-core
+
+**Support from:** 6.0.0
+
+**Source code:** [Editor.ts](https://github.com/Microsoft/roosterjs/blob/master/packages/roosterjs-editor-core/lib/editor/Editor.ts)

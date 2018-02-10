@@ -2,6 +2,8 @@ Go back to [How to use](How-to-use)
 
 Before start, let's see the different ways to use roosterjs. There are several ways to use RoosterJs, all of these ways have the same functionalities. You just need to pick one according to your project environment.
 
+(You can find all source code of the examples in this page under [publish/samplecode](https://github.com/Microsoft/roosterjs/tree/master/publish/samplecode) in source code.)
+
 ## Use packed file
 
     Under package roosterjs/dist, there are 10 files:

@@ -16,7 +16,7 @@ This section will introduce the basic knowledge of roosterjs. Please open sub to
 
 [Set and retrieve content](Set-and-retrieve-content)
 
-[Add customized plugins](Add-customized-plugins)
+[Modify content](Modify-content)
 
-[Use customized undo service](Use-customized-undo-service)
+[Dispose an editor](Dispose-an-editor)
 

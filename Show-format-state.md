@@ -74,3 +74,10 @@ To query format state after each edit event, you need to have a plugin to handle
 Another example is a sample Ribbon, you can check out source code from [roosterjs-react](https://github.com/Microsoft/roosterjs-react) project and see files under packages/roosterjs-react-ribbon.
 
 
+### More info
+
+**Package:** roosterjs-editor-api
+
+**Support from:** 6.0.0
+
+**Source code:** [getFormatState.ts](https://github.com/Microsoft/roosterjs/blob/master/packages/roosterjs-editor-api/lib/format/getFormatState.ts)

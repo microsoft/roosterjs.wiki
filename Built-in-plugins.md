@@ -8,25 +8,22 @@ In RoosterJs 6.7.0, there are 7 built-in plugins. 4 of them are by default loade
 
 [DefaultShortcut](DefaultShortcut-plugin)
 
-    This plugin will handle common edit operation which is not provided by web-browser. 
-    For example, when press Tab key in a list, with this plugin editor will indent current list item, while the
-    default browser behavior is to focus to next element outside editor.
+This plugin provides handlers to most common used shortcuts, such as Ctrl-B, Ctrl-I, Ctrl-U, Ctrl-., Ctrl-/, ...
 
 [HyperLink](HyperLink-plugin)
 
-    This plugin provides handlers to most common used shortcuts, such as Ctrl-B, Ctrl-I, Ctrl-U, Ctrl-., Ctrl-/, ...
+This plugin provides two functionalities:
+    
+1. For all hyperlinks inside the editor content, handle Ctrl + Click event to open this link since hyperlink can't be directly opened in editing mode
+2. When provided a string callback, this plugin will show a tooltip on hyperlink when hovering to tell user information about this link
 
 [Paste](Paste-plugin)
 
-    This plugin provides two functionalities:
-    
-    For all hyperlinks inside the editor content, handle Ctrl + Click event to open this link since hyperlink can't be directly opened in editing mode
-
-    When provided a string callback, this plugin will show a tooltip on hyperlink when hovering to tell user information about this link
+This plugin handles paste event, retrieve pasted content and insert it into content. It supports pasting both HTML content and inline image.
 
 [ContentEdit](ContentEdit-plugin)
 
-    This plugin handles paste event, retrieve pasted content and insert it into content. It supports pasting both HTML content and inline image.
+This plugin will handle common edit operation which is not provided by web-browser. For example, when press Tab key in a list, with this plugin editor will indent current list item, while the default browser behavior is to focus to next element outside editor.
 
 ### Additional plugins:
 
@@ -34,15 +31,15 @@ And the plugins below are not loaded by createEditor() by default. If you want t
 
 [Watermark](Watermark-plugin)
 
-    A plugin to support watermark text (a placeholder) when editor is empty.
+A plugin to support watermark text (a placeholder) when editor is empty.
 
 [InlineImageResize](InlineImageResize-plugin)
 
-    A plugin to support the functionality of resizing an inline image inside editor.
+A plugin to support the functionality of resizing an inline image inside editor.
 
 [TableResize](TableResize-plugin)
 
-    A plugin to support the functionality of resizing a table inside editor.
+A plugin to support the functionality of resizing a table inside editor.
 
 ### More plugins:
 

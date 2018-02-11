@@ -1,4 +1,4 @@
-Go back to [Bulit-in plugins](Bulit-in-plugins)
+Go back to [Built-in plugins](Built-in-plugins)
 
 DefaultShortcut provides some basic keyboard shortcuts for editor. Once this plugin is loaded by editor, user can use keyboard shortcuts such as Ctrl+Z, Ctrl+Y, Ctrl+/, ... to accelerate the operations. 
 

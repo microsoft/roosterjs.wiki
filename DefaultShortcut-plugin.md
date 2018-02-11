@@ -2,7 +2,7 @@ Go back to [Built-in plugins](Built-in-plugins)
 
 DefaultShortcut provides some basic keyboard shortcuts for editor. Once this plugin is loaded by editor, user can use keyboard shortcuts such as Ctrl+Z, Ctrl+Y, Ctrl+/, ... to accelerate the operations. 
 
-### Create editor instance
+### Create plugin instance
 
 DefaultShortcut is a built-in plugin of RoosterJs. When you create an editor with [createEditor() API](Create-an-editor-using-createEditor()-API), this plugin is already included.
 

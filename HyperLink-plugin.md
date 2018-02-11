@@ -6,7 +6,7 @@ Hyperlink plugin provides 3 functionalities:
 2. Since click on a hyperlink in editor will not bring user to that linked page, this plugin can help show a tooltip on hyperlink with specified text format.
 3. When Ctrl+Click on a hyperlink, open the link in target window
 
-### Create editor instance
+### Create plugin instance
 
 Hyperlink is a built-in plugin of RoosterJs. When you create an editor with [createEditor() API](Create-an-editor-using-createEditor()-API), this plugin is already included.
 

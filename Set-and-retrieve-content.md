@@ -4,44 +4,6 @@ Go back to [How to use](How-to-use)
 
 You are able to set initial HTML content of editor via [createEditor](Create-an-editor-using-createEditor()-API) API or [directly create instance of Editor class](Create-an-editor-using-Editor-class). Once editor is created, you can still modify the HTML content by some methods of Editor class.
 
-### insertContent method
-
-Editor.insertContent() method allow you to insert some HTML content to a specified position of editor:
-
-```typescript
-const enum ContentPosition {
-    Begin,
-    End,
-    SelectionStart,
-}
-
-interface InsertOption {
-    position: ContentPosition;
-    updateCursor: boolean;
-    replaceSelection: boolean;
-    insertOnNewLine: boolean;
-}
-
-public insertContent(content: string, option?: InsertOption);
-```
-
-The first parameter of insertContent() method is the HTML string to insert. You can insert any HTML string into editor and editor will not do any filtering of the content.
-
-The second parameter if the insert option. By default it will use this combination of values:
-
-* position: ContentPosition.SelectionStart
-* updateCursor: true
-* replaceSelection: true
-* insertOnNewLine: false
-
-### insertNode method
-
-Similarly, there is an insertNode() method to allow you insert an HTML DOM node. It has very similar signature with insertContent() method and the same default value of parameter:
-
-```typescript
-public insertNode(node: Node, option?: InsertOption);
-```
-
 ### setContent method
 
 To replace whole HTML content with a given HTML string, you can use Editor.setContent() method:
@@ -64,6 +26,10 @@ function convertInlineCss(
     additionalStyleNodes?: HTMLStyleElement[]
 ): string;
 ```
+
+### Insert content or node
+
+You can insert HTML content or DOM node into an existing content as well. Please refer to [Modify Content](Modify-content) section for more details.
 
 ## Retrieve content
 

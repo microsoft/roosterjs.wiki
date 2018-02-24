@@ -150,4 +150,4 @@ Note that these 3 methods are always available to be invoked as long as a valid 
 
 **Support from:** 6.6.0
 
-**Source code:** [Hyperlink.ts](https://github.com/Microsoft/roosterjs/blob/master/packages/roosterjs-editor-plugins/lib/Paste/Paste.ts)
+**Source code:** [Paste.ts](https://github.com/Microsoft/roosterjs/blob/master/packages/roosterjs-editor-plugins/lib/Paste/Paste.ts)

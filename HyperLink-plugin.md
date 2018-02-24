@@ -54,7 +54,7 @@ Where auto link happens, a ContentChangedEvent will be triggered with source equ
     }
 ```
 
-### More info
+## More info
 
 **Package:** roosterjs-editor-plugins
 

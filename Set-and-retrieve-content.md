@@ -90,7 +90,7 @@ public getTextContent(): string;
 This will return the plain text content inside editor without any format information.
 
 
-### More info
+## More info
 
 **Package:** roosterjs-editor-core
 

@@ -25,7 +25,7 @@ This plugin will provide the following keyboard shortcuts:
 | Toggle number list 	| Ctrl+/           	| Command+/       	|
 
 
-### More info
+## More info
 
 **Package:** roosterjs-editor-plugins
 

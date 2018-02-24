@@ -154,7 +154,7 @@ window.onload = () => {
 
 ```
 
-### More info
+## More info
 
 **Package:** roosterjs-editor-core
 

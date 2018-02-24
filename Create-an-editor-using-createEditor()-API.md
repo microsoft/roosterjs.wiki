@@ -59,7 +59,7 @@ let editor = createEditor(
 
 If you need to change more options, change parameter of default plugins, or remove any default plugin, please see [Create an editor using Editor class](Create-an-editor-using-Editor-class).
 
-### More info
+## More info
 
 **Package:** roosterjs
 

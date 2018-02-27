@@ -33,7 +33,7 @@ And the plugins below are not loaded by createEditor() by default. If you want t
 
 A plugin to support watermark text (a placeholder) when editor is empty.
 
-[InlineImageResize](InlineImageResize-plugin)
+[ImageResize](ImageResize-plugin)
 
 A plugin to support the functionality of resizing an inline image inside editor.
 

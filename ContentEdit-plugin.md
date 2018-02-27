@@ -60,9 +60,7 @@ When press Enter on empty line in a blockquote, unquote current line. Default va
 
 When press space after an asterik/dash (*/-) or number (1.) in an empty line, turn current line into bullet/numbering list. Default value is true.
 
-In RoosterJs 6.8.0, there will be a new feature added:
-
-### tabInTable
+### tabInTable (Added in 6.8.0)
 
 When press TAB or SHIFT+TAB key in table cell, jump to next/previous table cell. Default value is true.
 

@@ -16,7 +16,7 @@ There's no required parameter for this plugin. It used to have an optional param
 
 ## Event
 
-When finish resizing, this plugin will trigger a ContentChangedEvent with source equal to 'Format` (ChangeSource.Format).
+When finish resizing, this plugin will trigger a ContentChangedEvent with source equal to 'Format' (ChangeSource.Format).
 
 ## More info
 

@@ -12,10 +12,11 @@ This plugin provides handlers to most common used shortcuts, such as Ctrl-B, Ctr
 
 [HyperLink](HyperLink-plugin)
 
-This plugin provides two functionalities:
-    
-1. For all hyperlinks inside the editor content, handle Ctrl + Click event to open this link since hyperlink can't be directly opened in editing mode
-2. When provided a string callback, this plugin will show a tooltip on hyperlink when hovering to tell user information about this link
+Hyperlink plugin provides 3 functionalities:
+
+1. When type or paste a string looks like a hyperlink, it will automatically change this text in to hyperlink (`auto link`).
+2. Since click on a hyperlink in editor will not bring user to that linked page, this plugin can help show a tooltip on hyperlink with specified text format.
+3. When Ctrl+Click on a hyperlink, open the link in target window
 
 [Paste](Paste-plugin)
 

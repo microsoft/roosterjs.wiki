@@ -104,7 +104,7 @@ And there are several sub type of this interface, such as `PluginDomEvent`, `Con
 
 You can check the value of eventType property to know the type of this event, then cast it into related type then get more information from the sub type properties. In the example, it checks whether the event is a `KeyPress` event, then cast it into `PluginDomEvent`, which contains a rawEvent property -- the browser event object, and according to the type of event, it then cast the rawEvent object into a specific event type.
 
-## willHandleEventExclusively
+### willHandleEventExclusively
 
 Sometimes a plugin wants to handle an event and don't allow other plugin to handle it. For example, some plugin would like to show some UI such as a picker when user types some special charactor. Once the picker is shown, the plugin will handle further keyboard events exclusively so that another plugin can't show another picker at the same time. To archieve this goal, plugin can inherit `willHandleEventExclusively()` method, check the event whether it should be handled exclusively, then returns true. Once any plugin is returning true from `willHandleEventExclusively()`, only this plugin will receive this event in `onPluginEvent()` method and all other plugins will be ignored.
 

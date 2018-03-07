@@ -25,5 +25,9 @@ For more information about how to create a plugin, manage plugin lifecycle, how 
 
 [Plugin events](Plugin-events)
 
+[Handle more DOM events](Handle-more-DOM-events)
+
+[Trigger events](Trigger-events-from-plugin)
+
 [Best practice](Best-practice)
 

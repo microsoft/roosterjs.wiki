@@ -18,6 +18,8 @@ There's no required parameter for this plugin. It used to have an optional param
 
 When finish resizing, this plugin will trigger a ContentChangedEvent with source equal to 'Format' (ChangeSource.Format).
 
+For more inforation about `ContentChangedEvent`, please reference to [ContentChangedEvent](ContentChangedEvent)
+
 ## More info
 
 **Package:** roosterjs-editor-plugin

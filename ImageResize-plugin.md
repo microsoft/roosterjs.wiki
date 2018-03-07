@@ -37,6 +37,8 @@ Whether we want to force the inline image preserve its wdith/height ratio during
 
 When finish resizing, this plugin will trigger a ContentChangedEvent with source equal to 'ImageResize` (ChangeSource.ImageResize).
 
+For more inforation about `ContentChangedEvent`, please reference to [ContentChangedEvent](ContentChangedEvent)
+
 ## More info
 
 **Package:** roosterjs-plugin-image-resize

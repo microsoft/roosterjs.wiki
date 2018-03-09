@@ -1,5 +1,14 @@
 Go back to [Create your own plugin](Create-your-own-plugin)
 
+## Sub topics:
+
+[PluginDomEvent](PluginDomEvent)
+
+[ContentChangedEvent](ContentChangedEvent)
+
+[ExtractContentEvent](ExtractContentEvent)
+
+[BeforePasteEvent](BeforePasteEvent)
 Editor Plugin handles events in onPluginEvent() method. It takes an object which implements PluginEvent interface: 
 
 ```typescript
@@ -42,12 +51,3 @@ The other 3 events are triggered when somewhere calls editor.triggerEvent() API.
 | BeforePaste     | BeforePasteEvent             | -              | paste                        |
 
 
-### Sub topics:
-
-[PluginDomEvent](PluginDomEvent)
-
-[ContentChangedEvent](ContentChangedEvent)
-
-[ExtractContentEvent](ExtractContentEvent)
-
-[BeforePasteEvent](BeforePasteEvent)

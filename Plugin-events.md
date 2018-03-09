@@ -9,6 +9,9 @@ Go back to [Create your own plugin](Create-your-own-plugin)
 [ExtractContentEvent](ExtractContentEvent)
 
 [BeforePasteEvent](BeforePasteEvent)
+
+## PluginEvent interface
+
 Editor Plugin handles events in onPluginEvent() method. It takes an object which implements PluginEvent interface: 
 
 ```typescript

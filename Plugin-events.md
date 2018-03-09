@@ -43,14 +43,14 @@ The other 3 events are triggered when somewhere calls editor.triggerEvent() API.
 
 | PluginEventType | PluginEvent object interface | DOMEvent       | Trigger                      |
 |-----------------|------------------------------|----------------|------------------------------|
-| KeyDown         | PluginDomEvent               | keydown        | Browser DOM Event            |
-| KeyPress        | PluginDomEvent               | keypress       | Browser DOM Event            |
-| KeyUp           | PluginDomEvent               | keyup          | Browser DOM Event            |
-| CompositionEnd  | PluginDomEvent               | compositionend | Browser DOM Event            |
-| MouseDown       | PluginDomEvent               | mousedown      | Browser DOM Event            |
-| MouseUp         | PluginDomEvent               | mouseup        | Browser DOM Event            |
-| ContentChanged  | ContentChangedEvent          | -              | setContent, undo, paste, ... |
-| ExtractContent  | ExtractContentEvent          | -              | getContent                   |
-| BeforePaste     | BeforePasteEvent             | -              | paste                        |
+| KeyDown         | [PluginDomEvent](PluginDomEvent)               | keydown        | Browser DOM Event            |
+| KeyPress        | [PluginDomEvent](PluginDomEvent)               | keypress       | Browser DOM Event            |
+| KeyUp           | [PluginDomEvent](PluginDomEvent)               | keyup          | Browser DOM Event            |
+| CompositionEnd  | [PluginDomEvent](PluginDomEvent)               | compositionend | Browser DOM Event            |
+| MouseDown       | [PluginDomEvent](PluginDomEvent)               | mousedown      | Browser DOM Event            |
+| MouseUp         | [PluginDomEvent](PluginDomEvent)               | mouseup        | Browser DOM Event            |
+| ContentChanged  | [ContentChangedEvent](ContentChangedEvent)          | -              | setContent, undo, paste, ... |
+| ExtractContent  | [ExtractContentEvent](ExtractContentEvent)          | -              | getContent                   |
+| BeforePaste     | [BeforePasteEvent](BeforePasteEvent)             | -              | paste                        |
 
 

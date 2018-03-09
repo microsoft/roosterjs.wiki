@@ -1,5 +1,19 @@
 Go back to [Home](Home)
 
+## Sub topics:
+
+[Hello plugin](Hello-plugin)
+
+[Plugin lifecycle](Plugin-lifecycle)
+
+[Plugin events](Plugin-events)
+
+[Handle more DOM events](Handle-more-DOM-events)
+
+[Trigger events](Trigger-events-from-plugin)
+
+[Best practice](Best-practice)
+
 ## Why Plugin
 
 Roosterjs uses DOM API, Core API, Format API and built-in plugins to provide editing functionalities and the ability for customization. However, if you have the following requirement, the best way is to create your own plugin:
@@ -17,17 +31,4 @@ A RoosterJs plugin is a class implements EditorPlugin interface, and can be pass
 
 For more information about how to create a plugin, manage plugin lifecycle, how to handle and trigger editor events, and the best practice, please reference to the sub topics below.
 
-### Sub topics:
-
-[Hello plugin](Hello-plugin)
-
-[Plugin lifecycle](Plugin-lifecycle)
-
-[Plugin events](Plugin-events)
-
-[Handle more DOM events](Handle-more-DOM-events)
-
-[Trigger events](Trigger-events-from-plugin)
-
-[Best practice](Best-practice)
 

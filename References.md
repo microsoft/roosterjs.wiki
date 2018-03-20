@@ -12,7 +12,7 @@ This page is under construction. Please come back later, thanks!
 
 [roosterjs-editor-api](roosterjs-editor-api)
 
-[roorsterjs-editor-plugins](roorsterjs-editor-plugins)
+[roosterjs-editor-plugins](roosterjs-editor-plugins)
 
 [roosterjs](roosterjs)
 

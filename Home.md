@@ -8,6 +8,8 @@ handled in simple ways to generate the final HTML.
 
 ## Content
 
+[RoosterJs 7](RoosterJs-7)
+
 [How to use](How-to-use)
 
 [Built-in plugins](Built-in-plugins)

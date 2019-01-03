@@ -4,11 +4,7 @@ This page is under construction. Please come back later, thanks!
 
 ### Default plugins:
 
-In RoosterJs 6.7.0, there are 7 built-in plugins. 4 of them are by default loaded by createEditor() API. They are:
-
-[DefaultShortcut](DefaultShortcut-plugin)
-
-This plugin provides handlers to most common used shortcuts, such as Ctrl-B, Ctrl-I, Ctrl-U, Ctrl-., Ctrl-/, ...
+In RoosterJs 6.19.0, there are 6 built-in plugins. 3 of them are by default loaded by createEditor() API. They are:
 
 [HyperLink](HyperLink-plugin)
 

@@ -36,6 +36,13 @@ For more details, please see tables for each packages below:
 
 | Name                                       | Replacement                                                     | Comment                                                                           |
 | ------------------------------------------ | --------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| getFirstBlockElement                       | N/A                                                             |                                                                                   |
+| getLastBlockElement                        | N/A                                                             |                                                                                   |
+| getFirstLastBlockElement                   | N/A                                                             |                                                                                   |
+| TextInlineElement                          | N/A                                                             |                                                                                   |
+| getInlineElementBefore                     | N/A                                                             |                                                                                   |
+| getInlineElementAfter                      | N/A                                                             |                                                                                   |
+| matchWhiteSpaces                           | N/A                                                             |                                                                                   |
 | isTextualInlineElement                     | InlineElement.isTextualInlineElement()                          |                                                                                   |
 | wrapAll                                    | wrap()                                                          |                                                                                   |
 | TraversingScoper                           | N/A                                                             | Use Editor.get*Traverser() to specify content scope                               |

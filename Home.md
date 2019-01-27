@@ -16,9 +16,9 @@ handled in simple ways to generate the final HTML.
 
 [Create your own plugin](Create-your-own-plugin)
 
-[Work with source code](Work-with-source-code)
+[Contribute](Contribute)
 
-[References](References)
+[References](https://microsoft.github.io/roosterjs/docs/index.html)
 
 ## Features
 

@@ -10,6 +10,20 @@ To view the sample site, please click the link below:
 
 [RoosterJs Sample Site](https://microsoft.github.io/roosterjs/index.html).
 
+## Content
+
+[RoosterJs 7](RoosterJs-7)
+
+[How to use](How-to-use)
+
+[Built-in plugins](Built-in-plugins)
+
+[Create your own plugin](Create-your-own-plugin)
+
+[Contribute](Contribute)
+
+[References](https://microsoft.github.io/roosterjs/docs/index.html)
+
 ## Upgrade from RoosterJs 6.x
 
 If you are upgrading your project from RoosterJs 6.x, please read

@@ -11,15 +11,13 @@ function createEditor(
     initialContent?: string
 ): Editor;
 ```
-
 This function will create a new roosterjs editor using the passed-in DIV element with most common options.
 
-By default it will load 4 basic plugins:
+By default it will load 3 basic plugins:
 
-1. ContentEdit
-2. DefaultShortcut
-3. HyperLink
-4. PasteManager
+1. [ContentEdit](ContentEdit-plugin)
+2. [HyperLink](HyperLink-plugin)
+3. [Paste](Paste-plugin)
 
 For more information about these plugins, please see [Built-in plugins](Built-in-plugins).
 
@@ -66,3 +64,5 @@ If you need to change more options, change parameter of default plugins, or remo
 **Support from:** 6.0.0
 
 **Source code:** [createEditor.ts](https://github.com/Microsoft/roosterjs/blob/master/packages/roosterjs/lib/createEditor.ts)
+
+**Reference:** [https://microsoft.github.io/roosterjs/docs/modules/roosterjs.html#createeditor](https://microsoft.github.io/roosterjs/docs/modules/roosterjs.html#createeditor)

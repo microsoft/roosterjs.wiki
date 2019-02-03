@@ -60,7 +60,7 @@ To store and retrieve cache object, there is an API help you do the job:
 function cacheGetEventData<T>(event: PluginEvent, cacheKey: string, eventDataBuilder: () => T): T;
 ```
 
-For more details of this API, please see [Event Cache API](cache-api)
+For more details of this API, please see [Event Cache API](Event-Cache-API)
 
 ## Do null check of editor in any async callback
 

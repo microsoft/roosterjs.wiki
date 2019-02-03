@@ -10,7 +10,7 @@ Format API live in [roosterjs-editor-api](https://microsoft.github.io/roosterjs/
 
 Editor API live in [roosterjs-editor-core](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_core.html) package. They are methods of [Editor](https://microsoft.github.io/roosterjs/docs/classes/roosterjs_editor_core.editor.html) class, and provide the basic opeartions of the editor.
 
-### [Event Cache API](cache-api)
+### [Event Cache API](Event-Cache-API)
 
 Event Cache API live in [roosterjs-editor-core](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_core.html) package. They provide the ability to set and get cached values inside a [Plugin Event](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_types.html#pluginevent).
 

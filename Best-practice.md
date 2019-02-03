@@ -60,32 +60,7 @@ To store and retrieve cache object, there is an API help you do the job:
 function cacheGetEventData<T>(event: PluginEvent, cacheKey: string, eventDataBuilder: () => T): T;
 ```
 
-It requires 3 parameters:
-
-`event` is the PluginEvent object, the cache object will be stored into eventDataCache of this event.
-
-`cacheKey` is a unique key used for retrieve this cache object
-
-`eventDataBuilder` is a callback function to retrieve this cache object if it is not stored yet.
-
-For example, there is an API `cacheGetListState` to get current list state from cache. [ContentEdit plugin](ContentEdit-plugin) uses it in both `willHandleEventExclusively` and `onPluginEvent` method to get list state.
-
-```typescript
-export default function cacheGetListState(editor: Editor, event?: PluginEvent): ListState {
-    return cacheGetEventData<ListState>(event, EVENTDATACACHE_LISTSTATE, () => {
-        let itemNodes = queryNodesWithSelection(editor, 'li');
-        if (itemNodes.length > 0) {
-            let tagName = getTagOfNode(itemNodes[0].parentNode);
-            if (tagName == 'OL') {
-                return ListState.Numbering;
-            } else if (tagName == 'UL') {
-                return ListState.Bullets;
-            }
-        }
-        return ListState.None;
-    });
-}
-```
+For more details of this API, please see [Event Cache API](cache-api)
 
 ## Do null check of editor in any async callback
 

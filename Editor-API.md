@@ -26,7 +26,7 @@ Get BlockElement at given node
 
 Check if the node/range falls in the editor content
 
-### [queryElements](Query HTML elements in editor by selector)
+### [queryElements](https://microsoft.github.io/roosterjs/docs/classes/roosterjs_editor_core.editor.html#queryelements)
 
 Query HTML elements in editor by a selector string
 

@@ -1,4 +1,4 @@
-Selection APIs help manage focus/selections. Selection APIs include a [Position](https://microsoft.github.io/roosterjs/docs/classes/roosterjs_editor_dom.position.html) class and 4 related utilities.
+Selection APIs help manage focus/selections. Selection APIs include a [Position](https://microsoft.github.io/roosterjs/docs/classes/roosterjs_editor_dom.position.html) class and some related utilities.
 
 ## Position
 
@@ -133,3 +133,47 @@ Check if current position is after the given position.
 Move the position with the given offset, and return the moved result. This will only move under the same container node. If the moving result is beyond current container node, the result will be a trimmed position still under the same node.
 
 Note that a Position object is immutable. So that any methods changing current position will return a new one, and current position keeps no change.
+
+## Selection Utilities
+
+### getPositionRect
+
+```typescript
+function getPositionRect(position: NodePosition): Rect;
+```
+
+[getPositionRect()](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_dom.html#getpositionrect) function gets the top/bottom/left/right value of a position. Top-left corner of the document is (0,0). Note that a position has no width, so left and right value are always the same.
+
+### isPositionAtBeginningOf
+
+```typescript
+ function isPositionAtBeginningOf(position: NodePosition, targetNode: Node): boolean;
+```
+
+[isPositionAtBeginningOf()](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_dom.html#ispositionatbeginningof) function check if a given position is at the beginning of a node. The function returns true if there no visible content between the start of node and the given position. So that if there are some empty tag like SPAN, FONT, ..., return value is not impacted. But visible element such as IMG, LI will be treated as visible element and the funtion will return false if there are such elements before the position. See [isNodeEmpty()](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_dom.html#isnodeempty) for more details.
+
+### getSelectionPath
+
+```typescript
+function getSelectionPath(rootNode: HTMLElement, range: Range): SelectionPath;
+```
+
+[getSelectionPath()](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_dom.html#getselectionpath) function converts a Range object to a [SelectionPath](https://microsoft.github.io/roosterjs/docs/interfaces/roosterjs_editor_types.selectionpath.html) object to help serialize a range. When we want to save editor content with current selection, this function will be used.
+
+The function requires a rootNode as parameter, which will be the parent of all content. The result selection path will be relative to this root node.
+
+### createRange and getRangeFromSelectionPath
+
+```typescript
+function createRange(node: Node, endNode?: Node): Range;
+
+function createRange(start: NodePosition, end?: NodePosition): Range;
+
+function getRangeFromSelectionPath(rootNode: HTMLElement, path: SelectionPath): Range;
+```
+
+These functions are used for create a Range object from Nodes, Positions or SelectionPaths.
+
+[createRange()](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_dom.html#createrange) function can create a Range object from 1-2 Nodes or 1-2 NodePositions. If only 1 node is specified, the range will cover the node; if 2 nodes are specified, result will start before the first node and end after the second node. If only 1 NodePosition is specified, the result will be a collapsed range at the given position; if 2 NodePositions are specified, the result will start at the first position and end at the second position.
+
+[getRangeFromSelectionPath()](https://microsoft.github.io/roosterjs/docs/modules/roosterjs_editor_dom.html#getrangefromselectionpath) function converts a [SelectionPath](https://microsoft.github.io/roosterjs/docs/interfaces/roosterjs_editor_types.selectionpath.html) back to Range. It also requires a rootNode as paremeter which will be the root node of the content, selection path will be calculated from this root node.

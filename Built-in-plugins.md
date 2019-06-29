@@ -1,7 +1,5 @@
 Go back to [Home](Home)
 
-This page is under construction. Please come back later, thanks!
-
 ### Default plugins:
 
 In RoosterJs 6.19.0, there are 6 built-in plugins. 3 of them are by default loaded by createEditor() API. They are:

@@ -63,15 +63,3 @@ class EditorWrapper {
     }
 }
 ```
-
-## Persist state
-
-From the example code above, you may already see that the plugins are reused. This is allowed and it is a standard way to persist state when switching betwwen editable and non-editable mode. An example of this requirement is for Undo. 
-
-RoosterJs provides Undo class to support undo and redo operation. It stores undo snapshots. By default once dispose() method is invoked, it will remove all stored undo snapshots. But it also have a parameter in its constructor to allow preserve undo snapshots after disposal:
-
-```typescript
-constructor(private preserveSnapshots?: boolean);
-```
-
-So that we can pass true to this parameter and reuse the same Undo instance when recreating editor so that user can still undo to states before editable mode is changed.

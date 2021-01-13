@@ -8,20 +8,13 @@ In RoosterJs 8.0.0, we have some interface/API changes, as a full changed list, 
 
 Now, all public types/interfaces/enums are moved into roosterjs-editor-types package. If your program need to reference any of them, you just need to reference to this package without importing code from other packages and typescript can do strong-type check since you already have all type information. You only need to reference to other packages when you need to call functions or create instance of classes from them.
 
-### DarkMode
-   new enum
-   new event
-   new dataset names
-   deleted DarkModeOptions
-### Entity API
-### Experimental features
-### Editor API changes
-   getContent()
-### Cut/Copy/Paste
-   Merge ClipboardData and ClipboardItem, support EdgeLinkPreview, remove PasteOption
-   BeforeCutCopyEvent
-### Context menu
-### Auto complete
+These interfaces include:
+
+- [IEditor](https://microsoft.github.io/roosterjs/docs/interfaces/roosterjs_editor_types.ieditor.html)
+- [IContentTraverser](https://microsoft.github.io/roosterjs/docs/interfaces/roosterjs_editor_types.icontenttraverser.html)
+- [IPositionContentSearcher](https://microsoft.github.io/roosterjs/docs/interfaces/roosterjs_editor_types.ipositioncontentsearcher.html)
+
+For more detailed changes of types/API, see the links below.
 
 ## Interface and API changes
 

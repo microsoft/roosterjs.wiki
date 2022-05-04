@@ -20,3 +20,4 @@ This section will introduce the basic knowledge of roosterjs. Please open sub to
 
 [Dispose an editor](Dispose-an-editor)
 
+[Work with isolatedModules](Work-with-isolatedModules)

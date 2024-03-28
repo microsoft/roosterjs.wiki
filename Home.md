@@ -1,5 +1,5 @@
 
-## Upgrade from RoosterJs 9.*
+## Upgrade from RoosterJs 8.*
 
 Please see [here](RoosterJs-9).
 

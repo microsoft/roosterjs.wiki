@@ -1,10 +1,11 @@
-[![Build Status](https://api.travis-ci.org/microsoft/roosterjs.svg?branch=master)](https://www.travis-ci.org/microsoft/roosterjs)
 
 ## Upgrade from RoosterJs 9.*
 
 Please see [here](RoosterJs-9).
 
 ## Content
+
+(The content below is out-of-date and are not applied to RoosterJs 9.x. New content is on the way.)
 
 [How to use](How-to-use)
 
@@ -18,7 +19,7 @@ Please see [here](RoosterJs-9).
 
 ## Useful links
 
-[RoosterJs Sample Site](https://microsoft.github.io/roosterjs/index.html).
+[RoosterJs Demo Site](https://microsoft.github.io/roosterjs/index.html).
 
 [RoosterJs on NPM](https://www.npmjs.com/package/roosterjs)
 

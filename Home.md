@@ -1,8 +1,8 @@
 [![Build Status](https://api.travis-ci.org/microsoft/roosterjs.svg?branch=master)](https://www.travis-ci.org/microsoft/roosterjs)
 
-## Upgrade from RoosterJs 7.\*
+## Upgrade from RoosterJs 9.*
 
-Please see [here](https://github.com/microsoft/roosterjs/wiki/RoosterJs-8).
+Please see [here](RoosterJs-9).
 
 ## Content
 
